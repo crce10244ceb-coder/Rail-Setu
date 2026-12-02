@@ -52,11 +52,8 @@ This is an academic project in progress. It has been tested on a laptop in Chrom
 
 Planned next steps: Bluetooth beacons for exact position on the platform, an Android app, real train data, and calling or messaging for emergencies.
 
-## Team
+## Author
 
-- Chris Fernandes (group leader)
-- Shreya Mishra
-- Jack Sequeira
-- Neil Lobo
+Chris Fernandes
 
 Guide: Prof. Kalpana Sagvekar, Assistant Professor, Department of Computer Engineering
