@@ -48,7 +48,7 @@ Set the server address in the app to your computer's IP address. Allow microphon
 
 ## Status
 
-This is an academic project in progress. It has been tested on a laptop in Chrome and has not yet been tested on a real railway platform.
+Tested in a building society, where it works as intended. The train journey feature (next-stop alerts and warnings) is complete. It has not yet been tested on a real railway platform.
 
 Planned next steps: Bluetooth beacons for exact position on the platform, an Android app, real train data, and calling or messaging for emergencies.
 
