@@ -1,0 +1,8 @@
+build/
+.dart_tool/
+node_modules/
+__pycache__/
+.env
+*.pt
+tts_cache/
+.DS_Store
